@@ -12,58 +12,66 @@ B.Tech Information Technology at **ABV-IIITM Gwalior**, class of 2029. I build *
 
 Most of what I work on sits at the seam between the two: an agent that calls five external services and still has to return something trustworthy, a classifier that has to notice when the data underneath it has quietly shifted. The interesting problems are rarely the model. They're the schema, the retry, the drift test that fires at 3am.
 
-Outside the code, I'm **Vice Chair of the IEEE Student Branch** at ABV-IIITM Gwalior, where I run logistics for hackathons that pull 1,000+ participants and mentor juniors through their first GenAI projects.
+Outside the code, I'm the **ex Vice Chair of the IEEE Student Branch** at ABV-IIITM Gwalior, where I ran logistics for hackathons that pull 1,000+ participants and mentored juniors through their first GenAI projects.
+
+---
+
+## Open Source
+
+**[30 merged PRs across 10 repositories](https://github.com/search?q=author%3ADaksha1611+is%3Apr+is%3Amerged+-user%3ADaksha1611+-repo%3ASK8-infi%2FICGST-2026&type=pullrequests)** since September 2026, with 31 more open (krkn, Harbor, kthena, ScanCode and others).
+
+- **OpenVINO Model Server, OpenVINO and OpenVINO GenAI** (20 merged) — C++ and Python fixes in LLM serving (tool-call arguments, rerank and request validation, tokenizer output, generation limits), plus converter, Python API, benchmark_app, frontend-test and GenAI KV-cache issues.
+- **Flyte (5), Feast, kgateway, PipeCD, OpenLineage, Podman** — a Go concurrency leak in Flyte's event-watcher cache (with `-race` tests), GPU/TPU resource mapping, retry-backoff overflow and UDF serialization, plus Go and Java bugs in kgateway, PipeCD and OpenLineage.
+
+---
+
+## Experience
+
+**Software Engineer Intern (AI Systems), Ryse Technologies** · June – August 2026, remote
+
+Built the central orchestration service routing **10,000+ tasks a day**, then optimized its routing and dispatch path to cut misrouted payloads by **33%** and dispatch latency by **24%**. Also developed backend microservices with persistent data layers that keep task state intact across long-running distributed jobs.
 
 ---
 
 ## Selected Work
 
-### [AAFA — AI Agent Financial Analyst](https://github.com/Daksha1611/AI-Agent-Financial-Analyst)
+### [Themis — AI Pull-Request Reviewer & Eval Harness](https://github.com/Daksha1611/Themis)
 
-A multi-agent financial analysis platform built on **CrewAI**, orchestrating separate quantitative and qualitative agents that pull live market data through yfinance and Firecrawl.
+A GitHub App that reviews Python PRs for logic and security bugs: HMAC-verified webhooks, a Redis/ARQ job queue, a **LiteLLM** provider-fallback cascade with schema-validated output, and Langfuse tracing.
 
-The backend is async **FastAPI** integrating five external services — yfinance, Firecrawl, OpenRouter, Azure Blob Storage, Azure PostgreSQL — with reports persisted through SQLAlchemy ORM. Three **Pydantic**-validated tool schemas keep agent output honest, and **LiteLLM** lets the whole thing migrate across OpenAI, Groq, and OpenRouter without touching a line of agent logic.
+It is measured on a **238-case benchmark** built from five open-source repos. On the 121-case dev split it reaches **66.9% precision** (95% CI 58–75%) against 38.7% for a chance baseline. Repo-context retrieval (tree-sitter plus Qdrant hybrid search) raised definition recall from 25% to 63.5% at 4k tokens.
 
-![Python](https://img.shields.io/badge/Python-14161B?style=flat-square&logo=python&logoColor=C7C0AE)
-![CrewAI](https://img.shields.io/badge/CrewAI-14161B?style=flat-square&logoColor=C7C0AE)
-![LiteLLM](https://img.shields.io/badge/LiteLLM-14161B?style=flat-square&logoColor=C7C0AE)
-![FastAPI](https://img.shields.io/badge/FastAPI-14161B?style=flat-square&logo=fastapi&logoColor=C7C0AE)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-14161B?style=flat-square&logo=sqlalchemy&logoColor=C7C0AE)
-![Azure](https://img.shields.io/badge/Azure-14161B?style=flat-square&logo=microsoftazure&logoColor=C7C0AE)
+![Python](https://img.shields.io/badge/Python-14161B?style=flat-square&logo=python&logoColor=C7C0AE) ![FastAPI](https://img.shields.io/badge/FastAPI-14161B?style=flat-square&logo=fastapi&logoColor=C7C0AE) ![Redis](https://img.shields.io/badge/Redis-14161B?style=flat-square&logo=redis&logoColor=C7C0AE) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14161B?style=flat-square&logo=postgresql&logoColor=C7C0AE) ![Qdrant](https://img.shields.io/badge/Qdrant-14161B?style=flat-square&logo=qdrant&logoColor=C7C0AE) ![LiteLLM](https://img.shields.io/badge/LiteLLM-14161B?style=flat-square&logoColor=C7C0AE)
 
-### [Network Security — Phishing Detection MLOps](https://github.com/Daksha1611/NetworkSecurity)
+### [Pocket Change — Spending Limits for AI Agents](https://github.com/Daksha1611/Pocket-Change) · [AWS port](https://github.com/Daksha1611/AWS_) · [Demo](https://pocket-change-590042703212.asia-south1.run.app/)
 
-An end-to-end MLOps pipeline on the UCI Phishing dataset — **11,000+ samples, 30 features** — where five candidate algorithms are evaluated before the best one is promoted to deployment.
+A fail-closed payment gateway for AI agents: attenuable **Biscuit** capability tokens under one signed ceiling, a cumulative-spend ledger with two-phase reservations, idempotency keys and a hash-linked audit log, on Razorpay test mode.
 
-The part I care about is what happens after training. Validation and preprocessing run **KNN imputation** for missing values and **KS-tests** to catch statistical drift between the training distribution and whatever inference actually sees. **GitHub Actions** containerizes the app, pushes to **AWS ECR** for EC2 deployment, and logs every experiment to **MLflow** through DagsHub.
+An INR 6,00,000 task decomposed into a **121-node agent tree** could not exceed its ceiling, at 0.18 ms per check in memory (~190 ms Firestore-backed). Deployed on Cloud Run and ported to AWS.
 
-![Python](https://img.shields.io/badge/Python-14161B?style=flat-square&logo=python&logoColor=C7C0AE)
-![FastAPI](https://img.shields.io/badge/FastAPI-14161B?style=flat-square&logo=fastapi&logoColor=C7C0AE)
-![MLflow](https://img.shields.io/badge/MLflow-14161B?style=flat-square&logo=mlflow&logoColor=C7C0AE)
-![Docker](https://img.shields.io/badge/Docker-14161B?style=flat-square&logo=docker&logoColor=C7C0AE)
-![AWS](https://img.shields.io/badge/AWS_ECR_+_EC2-14161B?style=flat-square&logo=amazonwebservices&logoColor=C7C0AE)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-14161B?style=flat-square&logo=githubactions&logoColor=C7C0AE)
+![Python](https://img.shields.io/badge/Python-14161B?style=flat-square&logo=python&logoColor=C7C0AE) ![FastAPI](https://img.shields.io/badge/FastAPI-14161B?style=flat-square&logo=fastapi&logoColor=C7C0AE) ![Biscuit](https://img.shields.io/badge/Biscuit-14161B?style=flat-square&logoColor=C7C0AE) ![Firestore](https://img.shields.io/badge/Firestore-14161B?style=flat-square&logo=firebase&logoColor=C7C0AE) ![DynamoDB](https://img.shields.io/badge/DynamoDB-14161B?style=flat-square&logoColor=C7C0AE) ![Razorpay](https://img.shields.io/badge/Razorpay-14161B?style=flat-square&logo=razorpay&logoColor=C7C0AE)
 
-### [InterVue — AI-Powered Interview Coach](https://github.com/Daksha1611/InterVue)
+### [Interlock — Guarded Payment-Recovery Agent](https://github.com/Daksha1611/Interlock) · [Explorer](https://daksha1611.github.io/Interlock/)
 
-A full-stack interview platform on MVC architecture, exposing **14 REST endpoints** over MongoDB.
+An LLM agent proposes payment-recovery actions, and a deterministic gate of 13 invariants alone can move money. Every decision is replayable offline.
 
-Resume scoring is deliberately hybrid: a rule-based pass across five dimensions handles what is objectively checkable, and **GPT-4o-mini** via OpenRouter handles the contextual judgement a rulebook can't encode. Voice interaction runs entirely on the browser-native **Web Speech API** — SpeechSynthesis and SpeechRecognition — so the whole feature costs nothing per user.
+On 150 held-out orders (simulated outcome model) it recovered **46.0%** against 27.3% for scheduled retry with zero policy violations, and blocked all 31 dangerous proposals in a 100-decision adversarial suite while denying none of the 69 safe ones.
 
-![Node.js](https://img.shields.io/badge/Node.js-14161B?style=flat-square&logo=nodedotjs&logoColor=C7C0AE)
-![Express](https://img.shields.io/badge/Express-14161B?style=flat-square&logo=express&logoColor=C7C0AE)
-![MongoDB](https://img.shields.io/badge/MongoDB-14161B?style=flat-square&logo=mongodb&logoColor=C7C0AE)
-![OpenRouter](https://img.shields.io/badge/OpenRouter-14161B?style=flat-square&logoColor=C7C0AE)
-![Web Speech API](https://img.shields.io/badge/Web_Speech_API-14161B?style=flat-square&logoColor=C7C0AE)
+![Python](https://img.shields.io/badge/Python-14161B?style=flat-square&logo=python&logoColor=C7C0AE) ![FastAPI](https://img.shields.io/badge/FastAPI-14161B?style=flat-square&logo=fastapi&logoColor=C7C0AE) ![LLM Agents](https://img.shields.io/badge/LLM_Agents-14161B?style=flat-square&logoColor=C7C0AE) ![YAML Policy Engine](https://img.shields.io/badge/YAML_Policy_Engine-14161B?style=flat-square&logoColor=C7C0AE)
+
+### [PaperSynth — Multi-Paper Implementation-Spec Synthesizer](https://github.com/Daksha1611/papersynth)
+
+An 8-stage LLM pipeline that turns related ML papers into one provenance-traced, conflict-annotated implementation spec. Claims absent from their cited span are rejected, and unresolved conflicts go to a human. 632 tests.
+
+![Python](https://img.shields.io/badge/Python-14161B?style=flat-square&logo=python&logoColor=C7C0AE) ![Pydantic](https://img.shields.io/badge/Pydantic-14161B?style=flat-square&logo=pydantic&logoColor=C7C0AE) ![Typer](https://img.shields.io/badge/Typer-14161B?style=flat-square&logoColor=C7C0AE) ![NetworkX](https://img.shields.io/badge/NetworkX-14161B?style=flat-square&logoColor=C7C0AE) ![JSON Schema](https://img.shields.io/badge/JSON_Schema-14161B?style=flat-square&logoColor=C7C0AE)
 
 <details>
 <summary><strong>Also on the shelf</strong> — hackathon builds and earlier work</summary>
 <br />
 
-- [**Themis**](https://github.com/Daksha1611/Themis) — a GitHub App that reviews pull requests, with a reliability layer that blocks changes that make review quality worse.
-- [**Pocket Change**](https://github.com/Daksha1611/Pocket-Change) — bounded, auditable spending authority for AI agents: you hand an agent pocket change, not your wallet.
-- [**Interlock**](https://github.com/Daksha1611/Interlock) — payment-recovery agent where a deterministic policy gate, not the LLM, controls every money action. Built for the Razorpay AI Buildathon.
-- [**papersynth**](https://github.com/Daksha1611/papersynth) — turns several research papers into one citation-traced, contradiction-annotated implementation spec.
+- [**AAFA**](https://github.com/Daksha1611/AI-Agent-Financial-Analyst) — multi-agent financial analysis on CrewAI and FastAPI.
+- [**Network Security**](https://github.com/Daksha1611/NetworkSecurity) — phishing-detection MLOps pipeline with drift tests, MLflow and AWS deployment.
+- [**InterVue**](https://github.com/Daksha1611/InterVue) — AI-powered interview coach with hybrid resume scoring and voice interaction.
 - [**pharos**](https://github.com/Daksha1611/pharos) — disaster resource orchestration, turning multilingual distress signals into something dispatchable.
 - [**In-Depth EDA**](https://github.com/Daksha1611/In-Depth-Exploratory-Data-Analysis-EDA-) — kept around because it's where the statistics habits started.
 
@@ -78,6 +86,8 @@ Resume scoring is deliberately hybrid: a rule-based pass across five dimensions 
 ![Python](https://img.shields.io/badge/Python-14161B?style=for-the-badge&logo=python&logoColor=C7C0AE)
 ![C++](https://img.shields.io/badge/C++-14161B?style=for-the-badge&logo=cplusplus&logoColor=C7C0AE)
 ![JavaScript](https://img.shields.io/badge/JavaScript-14161B?style=for-the-badge&logo=javascript&logoColor=C7C0AE)
+![TypeScript](https://img.shields.io/badge/TypeScript-14161B?style=for-the-badge&logo=typescript&logoColor=C7C0AE)
+![Go](https://img.shields.io/badge/Go-14161B?style=for-the-badge&logo=go&logoColor=C7C0AE)
 ![SQL](https://img.shields.io/badge/SQL-14161B?style=for-the-badge&logo=postgresql&logoColor=C7C0AE)
 ![Java](https://img.shields.io/badge/Java-14161B?style=for-the-badge&logo=openjdk&logoColor=C7C0AE)
 ![Verilog](https://img.shields.io/badge/Verilog-14161B?style=for-the-badge&logoColor=C7C0AE)
@@ -88,6 +98,9 @@ Resume scoring is deliberately hybrid: a rule-based pass across five dimensions 
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI-1E1812?style=for-the-badge&logoColor=C99A5B)
 ![CrewAI](https://img.shields.io/badge/CrewAI-1E1812?style=for-the-badge&logoColor=C99A5B)
 ![LiteLLM](https://img.shields.io/badge/LiteLLM-1E1812?style=for-the-badge&logoColor=C99A5B)
+![RAG](https://img.shields.io/badge/RAG-1E1812?style=for-the-badge&logoColor=C99A5B)
+![Qdrant](https://img.shields.io/badge/Qdrant-1E1812?style=for-the-badge&logo=qdrant&logoColor=C99A5B)
+![Google ADK](https://img.shields.io/badge/Google_ADK-1E1812?style=for-the-badge&logo=google&logoColor=C99A5B)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1E1812?style=for-the-badge&logo=scikitlearn&logoColor=C99A5B)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-1E1812?style=for-the-badge&logo=tensorflow&logoColor=C99A5B)
 ![Keras](https://img.shields.io/badge/Keras-1E1812?style=for-the-badge&logo=keras&logoColor=C99A5B)
@@ -107,6 +120,8 @@ Resume scoring is deliberately hybrid: a rule-based pass across five dimensions 
 ![Azure](https://img.shields.io/badge/Azure-14161B?style=for-the-badge&logo=microsoftazure&logoColor=C7C0AE)
 ![Docker](https://img.shields.io/badge/Docker-14161B?style=for-the-badge&logo=docker&logoColor=C7C0AE)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-14161B?style=for-the-badge&logo=githubactions&logoColor=C7C0AE)
+![GCP Cloud Run](https://img.shields.io/badge/GCP_Cloud_Run-14161B?style=for-the-badge&logo=googlecloud&logoColor=C7C0AE)
+![pytest](https://img.shields.io/badge/pytest-14161B?style=for-the-badge&logo=pytest&logoColor=C7C0AE)
 ![Linux](https://img.shields.io/badge/Linux-14161B?style=for-the-badge&logo=linux&logoColor=C7C0AE)
 ![Git](https://img.shields.io/badge/Git-14161B?style=for-the-badge&logo=git&logoColor=C7C0AE)
 
@@ -114,6 +129,8 @@ Resume scoring is deliberately hybrid: a rule-based pass across five dimensions 
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14161B?style=for-the-badge&logo=postgresql&logoColor=C7C0AE)
 ![MongoDB](https://img.shields.io/badge/MongoDB-14161B?style=for-the-badge&logo=mongodb&logoColor=C7C0AE)
+![Redis](https://img.shields.io/badge/Redis-14161B?style=for-the-badge&logo=redis&logoColor=C7C0AE)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-14161B?style=for-the-badge&logoColor=C7C0AE)
 ![pandas](https://img.shields.io/badge/pandas-14161B?style=for-the-badge&logo=pandas&logoColor=C7C0AE)
 ![NumPy](https://img.shields.io/badge/NumPy-14161B?style=for-the-badge&logo=numpy&logoColor=C7C0AE)
 ![Streamlit](https://img.shields.io/badge/Streamlit-14161B?style=for-the-badge&logo=streamlit&logoColor=C7C0AE)
@@ -123,9 +140,10 @@ Resume scoring is deliberately hybrid: a rule-based pass across five dimensions 
 
 ## Beyond The Code
 
-- **AWS Certified AI Practitioner** (AIF-C01), plus a Complete Data Science & ML Bootcamp.
-- **Vice Chair, IEEE Student Branch, ABV-IIITM Gwalior** — led sponsorship, logistics, and operations for Hacksagon 2026 and Hackagon, supporting 1,000+ participants, and coordinated the IEEE IATMSI international conference.
-- **Technical mentorship** — running sessions on Generative AI and ML fundamentals, walking students through designing and shipping their first AI projects.
+- **AWS Certified AI Practitioner** ([AIF-C01](https://www.credly.com/badges/4590d291-96a6-40f2-b3e1-ae48346b0d4d/public_url)), plus a Complete Data Science & ML Bootcamp.
+- **Ex Vice Chair, IEEE Student Branch, ABV-IIITM Gwalior** — led sponsorship, logistics, and operations for Hacksagon 2026 and Hackagon, supporting 1,000+ on-site participants and 5,000+ registrations, and coordinated the IEEE IATMSI international conference.
+- **300+ problems solved** on LeetCode and GfG.
+- **Technical mentorship** — mentoring 200+ juniors, running sessions on Generative AI and ML fundamentals, walking students through designing and shipping their first AI projects.
 
 ---
 
