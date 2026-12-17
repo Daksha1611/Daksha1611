@@ -12,7 +12,7 @@ B.Tech Information Technology at **ABV-IIITM Gwalior**, class of 2029. I build *
 
 Most of what I work on sits at the seam between the two: an agent that calls five external services and still has to return something trustworthy, a classifier that has to notice when the data underneath it has quietly shifted. The interesting problems are rarely the model. They're the schema, the retry, the drift test that fires at 3am.
 
-Outside the code, I'm the **ex Vice Chair of the IEEE Student Branch** at ABV-IIITM Gwalior, where I ran logistics for hackathons that pull 1,000+ participants and mentored juniors through their first GenAI projects.
+Outside the code, I was the **Vice Chair of the IEEE Student Branch** at ABV-IIITM Gwalior, where I ran logistics for hackathons that pull 1,000+ participants and mentored juniors through their first GenAI projects.
 
 ---
 
@@ -105,6 +105,14 @@ An 8-stage LLM pipeline that turns related ML papers into one provenance-traced,
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-1E1812?style=for-the-badge&logo=tensorflow&logoColor=C99A5B)
 ![Keras](https://img.shields.io/badge/Keras-1E1812?style=for-the-badge&logo=keras&logoColor=C99A5B)
 ![MLflow](https://img.shields.io/badge/MLflow-1E1812?style=for-the-badge&logo=mlflow&logoColor=C99A5B)
+![PyTorch](https://img.shields.io/badge/PyTorch-1E1812?style=for-the-badge&logo=pytorch&logoColor=C99A5B)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-1E1812?style=for-the-badge&logo=huggingface&logoColor=C99A5B)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-1E1812?style=for-the-badge&logoColor=C99A5B)
+![LangChain](https://img.shields.io/badge/LangChain-1E1812?style=for-the-badge&logo=langchain&logoColor=C99A5B)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-1E1812?style=for-the-badge&logoColor=C99A5B)
+![Langfuse](https://img.shields.io/badge/Langfuse-1E1812?style=for-the-badge&logoColor=C99A5B)
+![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-1E1812?style=for-the-badge&logoColor=C99A5B)
+![Strands Agents](https://img.shields.io/badge/Strands_Agents-1E1812?style=for-the-badge&logoColor=C99A5B)
 
 **Backend / APIs**
 
@@ -113,6 +121,9 @@ An 8-stage LLM pipeline that turns related ML papers into one provenance-traced,
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-14161B?style=for-the-badge&logo=sqlalchemy&logoColor=C7C0AE)
 ![Node.js](https://img.shields.io/badge/Node.js-14161B?style=for-the-badge&logo=nodedotjs&logoColor=C7C0AE)
 ![Express](https://img.shields.io/badge/Express-14161B?style=for-the-badge&logo=express&logoColor=C7C0AE)
+![WebSockets](https://img.shields.io/badge/WebSockets-14161B?style=for-the-badge&logoColor=C7C0AE)
+![JWT](https://img.shields.io/badge/JWT-14161B?style=for-the-badge&logo=jsonwebtokens&logoColor=C7C0AE)
+![Alembic](https://img.shields.io/badge/Alembic-14161B?style=for-the-badge&logoColor=C7C0AE)
 
 **Cloud / DevOps**
 
@@ -122,6 +133,8 @@ An 8-stage LLM pipeline that turns related ML papers into one provenance-traced,
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-14161B?style=for-the-badge&logo=githubactions&logoColor=C7C0AE)
 ![GCP Cloud Run](https://img.shields.io/badge/GCP_Cloud_Run-14161B?style=for-the-badge&logo=googlecloud&logoColor=C7C0AE)
 ![pytest](https://img.shields.io/badge/pytest-14161B?style=for-the-badge&logo=pytest&logoColor=C7C0AE)
+![Vitest](https://img.shields.io/badge/Vitest-14161B?style=for-the-badge&logo=vitest&logoColor=C7C0AE)
+![Playwright](https://img.shields.io/badge/Playwright-14161B?style=for-the-badge&logoColor=C7C0AE)
 ![Linux](https://img.shields.io/badge/Linux-14161B?style=for-the-badge&logo=linux&logoColor=C7C0AE)
 ![Git](https://img.shields.io/badge/Git-14161B?style=for-the-badge&logo=git&logoColor=C7C0AE)
 
@@ -135,6 +148,12 @@ An 8-stage LLM pipeline that turns related ML papers into one provenance-traced,
 ![NumPy](https://img.shields.io/badge/NumPy-14161B?style=for-the-badge&logo=numpy&logoColor=C7C0AE)
 ![Streamlit](https://img.shields.io/badge/Streamlit-14161B?style=for-the-badge&logo=streamlit&logoColor=C7C0AE)
 ![React](https://img.shields.io/badge/React-14161B?style=for-the-badge&logo=react&logoColor=C7C0AE)
+![Next.js](https://img.shields.io/badge/Next.js-14161B?style=for-the-badge&logo=nextdotjs&logoColor=C7C0AE)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-14161B?style=for-the-badge&logo=tailwindcss&logoColor=C7C0AE)
+![Vite](https://img.shields.io/badge/Vite-14161B?style=for-the-badge&logo=vite&logoColor=C7C0AE)
+![Redux](https://img.shields.io/badge/Redux-14161B?style=for-the-badge&logo=redux&logoColor=C7C0AE)
+![Firebase](https://img.shields.io/badge/Firebase-14161B?style=for-the-badge&logo=firebase&logoColor=C7C0AE)
+![SciPy](https://img.shields.io/badge/SciPy-14161B?style=for-the-badge&logo=scipy&logoColor=C7C0AE)
 
 ---
 
@@ -142,7 +161,6 @@ An 8-stage LLM pipeline that turns related ML papers into one provenance-traced,
 
 - **AWS Certified AI Practitioner** ([AIF-C01](https://www.credly.com/badges/4590d291-96a6-40f2-b3e1-ae48346b0d4d/public_url)), plus a Complete Data Science & ML Bootcamp.
 - **Ex Vice Chair, IEEE Student Branch, ABV-IIITM Gwalior** — led sponsorship, logistics, and operations for Hacksagon 2026 and Hackagon, supporting 1,000+ on-site participants and 5,000+ registrations, and coordinated the IEEE IATMSI international conference.
-- **300+ problems solved** on LeetCode and GfG.
 - **Technical mentorship** — mentoring 200+ juniors, running sessions on Generative AI and ML fundamentals, walking students through designing and shipping their first AI projects.
 
 ---
